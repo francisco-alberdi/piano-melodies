@@ -124,7 +124,7 @@ export default function AboutPage() {
           ]}
           imageSrc="/images/portraits/ulyana_portrait.jpeg"
           imageAlt="Ulyana Koshechkina Portrait"
-          imagePosition="left"
+          imagePosition="right"
         />
       </main>
     </div>
