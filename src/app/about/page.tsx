@@ -41,7 +41,7 @@ export default function AboutPage() {
             "Since her time at the University of Miami, Begoña has been teaching piano throughout the community and, in January 2024, established Piano Melodies LLC. With over five years of teaching experience, she has worked with students across a wide range of abilities, including those on the autism spectrum, students with ADHD, speech delays, anxiety, and neurotypical learners.",
             "Drawing on her background in music therapy, Begoña uses a therapeutic and individualized approach to teaching. She is dedicated to creating accessible and meaningful music opportunities for children with high support needs, carefully adapting her methods to match each student’s strengths, challenges, and learning style. By integrating therapeutic strategies with piano instruction, she ensures that every child can experience not only musical growth, but also confidence, joy, and connection through music.",
           ]}
-          imageSrc="/images/portraits/begona_portrait.png"
+          imageSrc="/images/portraits/begona_portrait.jpg"
           imageAlt="Begoña Portrait"
           imagePosition="right"
         />
@@ -69,7 +69,7 @@ export default function AboutPage() {
             "After moving to the U.S., she joined the Musicall Youth Orchestra of Miami and performed at the 2024 Summa Cum Laude Festival in Austria, where her ensemble won 1st place. While there, she also took master classes with faculty from the University of Music and Performing Arts in Vienna.",
             "Maria is currently pursuing a Music Performance degree (Flute & Piano) at Florida International University. With several years of teaching experience, she brings dedication and care to every student — sharing her love for both music education and music therapy.",
           ]}
-          imageSrc="/images/portraits/maria_portrait.png"
+          imageSrc="/images/portraits/maria_portrait.jpg"
           imageAlt="Maria Portrait"
           imagePosition="right"
         />
@@ -82,7 +82,7 @@ export default function AboutPage() {
               "Gabriela Timofte is a professional violinist, pianist, and educator. With extensive experience performing internationally as a soloist, chamber musician, and orchestral violinist, she has had the privilege of collaborating with renowned conductors and esteemed ensembles. In addition to her performance career, she is deeply passionate about music education and has over 8 years of experience. She has taught students ranging from young beginners to graduate-level musicians, providing both private instruction and ensemble coaching.",
               "Gabriela has also worked with students on the spectrum, thoughtfully adapting her teaching approach to support a wide range of learning styles and needs. She is committed to fostering an inclusive and encouraging environment where every student can thrive. Her experience as a Graduate Assistant at FIU further strengthened her ability to mentor students in violin technique, piano, musical interpretation, and performance preparation.",
             ]}
-            imageSrc="/images/portraits/gabriela_portrait.png"
+            imageSrc="/images/portraits/gabriela_portrait.jpg"
             imageAlt="Gabriela Portrait"
             imagePosition="left"
           />
@@ -96,7 +96,7 @@ export default function AboutPage() {
             "Her goal is to inspire a lifelong love of music while fostering creativity, discipline, and confidence in her students. Skilled in teaching violin, viola, cello, piano, music theory, and ensemble performance, Leidy adapts her teaching methods to meet the unique needs of each student.",
             "With a background in both classical music and contemporary styles, she strives to make learning music engaging and accessible. Leidy is committed to creating an inclusive and supportive learning environment where students can thrive artistically and personally. Whether preparing students for performances, exams, or simply cultivating their musical interests, she brings enthusiasm, expertise, and a deep love for music to every lesson.",
           ]}
-          imageSrc="/images/portraits/leidy_portrait.png"
+          imageSrc="/images/portraits/leidy_portrait.jpg"
           imageAlt="Leidy Portrait"
           imagePosition="right"
         />
@@ -109,7 +109,7 @@ export default function AboutPage() {
             "With a passion for working with students of different ages and experience levels, Maria Carla creates a positive and encouraging learning environment where students feel comfortable exploring music and developing at their own pace. She believes that music lessons should be both educational and enjoyable, and she strives to make each lesson engaging, supportive, and tailored to the individual needs and goals of every student.",
             "As a performer, Maria Carla brings her own experience and love for music into her teaching, inspiring students to build strong musical foundations while developing a genuine appreciation for their instrument. She is fluent in both English and Spanish and is excited to share her passion for music with the students at Piano Melodies Studio.",
           ]}
-          imageSrc="/images/portraits/maria_c_portrait.png"
+          imageSrc="/images/portraits/maria_c_portrait.jpg"
           imageAlt="Maria Carla Portrait"
           imagePosition="left"
         />
