@@ -28,7 +28,7 @@ export default function ContactPage() {
               Step Up For Students
             </Button>,
           ]}
-          imageSrc="/images/students/student_4.png"
+          imageSrc="/images/students/student_1.jpg"
           imageAlt="Student learning piano"
           imagePosition="right"
         />
