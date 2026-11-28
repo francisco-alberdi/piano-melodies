@@ -19,4 +19,4 @@ rsync -az --delete --chmod=Du=rwx,Dg=rx,Do=rx,Fu=rw,Fg=r,Fo=r dist/ "$SERVER:/va
 # sudo chmod o+rx /var/www/piano-melodies /var/www/piano-melodies/releases
 # sudo chmod -R a+rX /var/www/piano-melodies/current
 
-ln -sfnT /var/www/piano-melodies/releases/20261128122606 current
+# ln -sfnT /var/www/piano-melodies/releases/20261128122606 current

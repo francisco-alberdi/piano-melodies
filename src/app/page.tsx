@@ -115,7 +115,7 @@ export default function HomePage() {
               reviewerName="Adrienne"
             />
             <Review
-              imageSrc="/images/teaching/maria_teaching.jpg"
+              imageSrc="/images/teaching/maria_teaching_1.jpg"
               imageAlt="Maria teaching piano"
               reviewText="We've been clients of Piano Melodies for almost one year and would highly recommend them! Ms. Maria is a very talented, patient and warm instructor. She’s formed a connection with both of my children and they’ve learned so much. I’m most impressed with her individualized approach and professionalism."
               reviewerName="Adriana"
