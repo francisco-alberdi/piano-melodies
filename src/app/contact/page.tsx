@@ -93,7 +93,7 @@ export default function ContactPage() {
               </div>
             </div>,
           ]}
-          imageSrc="/images/teaching/begona_teaching_1.png"
+          imageSrc="/images/teaching/begona_teaching_1.jpg"
           imageAlt="Beona teaching piano"
           imagePosition="left"
         />

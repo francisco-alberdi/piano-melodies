@@ -55,7 +55,7 @@ export default function HomePage() {
               "Inspired by music therapy principles and guided by an adaptive teaching approach, we create lessons that are engaging, flexible, and meaningful. Children on the autism spectrum, those with ADHD, speech delays, other developmental or learning differences, and neurotypical students all thrive in an environment built on encouragement, patience, and joy.",
               "We are also proud providers for the Step Up For Students scholarship program, helping eligible families use their scholarship benefits toward piano lessons.",
             ]}
-            imageSrc="/images/teaching/teaching.png"
+            imageSrc="/images/teaching/teaching_1.jpg"
             imageAlt="Piano Melodies Recital Group"
             imagePosition="right"
           />
@@ -117,7 +117,7 @@ export default function HomePage() {
             <Review
               imageSrc="/images/teaching/maria_teaching.jpg"
               imageAlt="Maria teaching piano"
-              reviewText="We’ve been clients of Piano Melodies for almost one year and would highly recommend them! Ms. Maria is a very talented, patient and warm instructor. She’s formed a connection with both of my children and they’ve learned so much. I’m most impressed with her individualized approach and professionalism."
+              reviewText="We've been clients of Piano Melodies for almost one year and would highly recommend them! Ms. Maria is a very talented, patient and warm instructor. She’s formed a connection with both of my children and they’ve learned so much. I’m most impressed with her individualized approach and professionalism."
               reviewerName="Adriana"
             />
           </div>

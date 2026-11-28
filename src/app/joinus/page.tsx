@@ -71,7 +71,7 @@ export default function JoinUsPage() {
             '"I really enjoy teaching at Piano Melodies. The work environment is so welcoming, and all of the teachers, students, and their families are very sweet and make the studio feel like a great community. One of my favorite parts of teaching here is getting to watch my students grow—not just as musicians, but as kind and wonderful people."',
             " - Maria Karla Molina Hernandez, Piano Melodies Teacher",
           ]}
-          imageSrc="/images/teaching/maria_teaching_2.png"
+          imageSrc="/images/teaching/maria_teaching_2.jpg"
           imageAlt="Maria Teaching Piano"
           imagePosition="left"
         />
